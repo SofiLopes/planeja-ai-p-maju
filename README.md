@@ -55,8 +55,8 @@ http://localhost/planeja-ai/
 
 | Usuario | Senha |
 | --- | --- |
-| maria | password |
-| joao | password |
+| maria | PlanejaAi@2026 |
+| joao | PlanejaAi@2026 |
 
 As senhas estao salvas no banco como hash e sao conferidas no PHP com `password_verify()`.
 
@@ -74,4 +74,5 @@ includes/autentica.php       Protecao das paginas internas
 assets/css/style.css         Aparencia do site
 assets/js/validacao.js       Validacoes no navegador
 banco/schema.sql             Criacao inicial do banco
+banco/redefinir_usuarios.sql Atualiza os usuarios de teste
 ```

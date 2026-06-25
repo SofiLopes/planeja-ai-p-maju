@@ -29,7 +29,9 @@ $tarefas = $stmt->fetchAll(PDO::FETCH_ASSOC);
 </head>
 <body>
     <header class="topo">
-        <p class="marca">Planeja Ai</p>
+        <a href="tarefas.php" class="topo-logo-link">
+            <img src="imagens/logo.png" alt="Logo Planeja Ai" class="logo-topo">
+        </a>
         <nav>
             <span>Usuário: <?= htmlspecialchars($_SESSION['usuario_nome']) ?></span>
             <a class="botao secundario" href="logout.php">Sair</a>

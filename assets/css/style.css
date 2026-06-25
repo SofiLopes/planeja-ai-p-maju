@@ -56,19 +56,39 @@ a {
   overflow: hidden;
 }
 
-.login-card::before {
-  content: "Planeja Ai  Planeja Ai  Planeja Ai";
-  display: block;
-  margin: -28px -28px 22px;
-  padding: 10px 18px;
-  background: var(--cor-principal);
-  color: #fffdf6;
-  font-size: 14px;
-  font-weight: 700;
-  white-space: nowrap;
-  word-spacing: 18px;
+.logo-login-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
 }
 
+.logo-login {
+  display: block;
+  width: 360px;
+  max-width: 100%;
+  height: auto;
+}
+
+.logo-topo {
+  display: block;
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+}
+
+.topo-logo-link {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.topo-menu {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+}
 .marca {
   margin: 0;
   color: var(--cor-principal);
@@ -279,6 +299,7 @@ button:hover,
   margin-top: 12px;
 }
 
+
 @media (max-width: 700px) {
   .topo,
   .cabecalho-pagina,
@@ -297,3 +318,13 @@ button:hover,
     flex-direction: column;
   }
 }
+
+.login-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+
+

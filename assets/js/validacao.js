@@ -3,12 +3,6 @@ document.addEventListener('DOMContentLoaded', function () {
   const formulariosExcluir = document.querySelectorAll('.form-excluir');
   const linksIndisponiveis = document.querySelectorAll('[data-indisponivel]');
 
-  linksIndisponiveis.forEach(function (link) {
-    link.addEventListener('click', function (event) {
-      event.preventDefault();
-      alert('Funcionalidade não disponível neste trabalho.');
-    });
-  });
 
   formulariosExcluir.forEach(function (formulario) {
     formulario.addEventListener('submit', function (event) {

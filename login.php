@@ -48,8 +48,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body class="pagina-login">
     <main class="login-container">
+
         <section class="login-card">
-            <p class="marca">Planeja Ai</p>
+            <div class="logo-login-area">
+                <img src="imagens/logo.png" alt="Logo Planeja Ai" class="logo-login">
+            </div>
             <h1>Gerenciador de tarefas pessoais</h1>
             <p class="subtitulo-login">Login</p>
 
@@ -67,10 +70,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <button type="submit">Entrar</button>
             </form>
 
-            <div class="links-login">
-                <a href="#" data-indisponivel>Esqueci minha senha</a>
-                <a href="#" data-indisponivel>Quero me cadastrar</a>
-            </div>
         </section>
     </main>
 
